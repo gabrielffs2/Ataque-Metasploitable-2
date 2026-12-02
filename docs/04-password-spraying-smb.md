@@ -45,4 +45,3 @@ smbclient -L //192.168.56.101 -U msfadmin
 
 Foram listados os compartilhamentos `print$`, `tmp`, `opt`, `IPC$`, `ADMIN$` e `msfadmin`.
 
-![Password Spraying SMB e validação com smbclient](../images/07-medusa-smb-validacao.jpg)
